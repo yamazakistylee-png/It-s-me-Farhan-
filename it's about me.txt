@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mohammad Farhan Reza</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #111827; /* Dark blue-gray */
+            color: #f3f4f6; /* Light gray text */
+        }
+        .gradient-text {
+            background: linear-gradient(to right, #38bdf8, #818cf8);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+        .card {
+            background-color: #1f2937; /* Lighter dark shade */
+            border-radius: 1rem;
+            overflow: hidden;
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+            border: 1px solid #374151;
+        }
+        .card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 15px -3px rgba(56, 189, 248, 0.2), 0 4px 6px -2px rgba(56, 189, 248, 0.1);
+        }
+        .social-icon {
+            transition: transform 0.2s ease-in-out;
+        }
+        .social-icon:hover {
+            transform: scale(1.1);
+        }
+    </style>
+</head>
+<body class="antialiased">
+
+    <!-- Main Container -->
+    <div class="container mx-auto p-4 sm:p-6 md:p-8 max-w-5xl">
+
+        <!-- Header Section -->
+        <header class="text-center mb-12">
+            <h1 class="text-4xl md:text-6xl font-bold gradient-text">Mohammad Farhan Reza</h1>
+            <p class="text-lg md:text-xl text-gray-400 mt-2">Welcome to my personal space</p>
+        </header>
+
+        <!-- Gallery Section -->
+        <main>
+            <section id="gallery">
+                <h2 class="text-3xl font-bold text-center mb-8 text-gray-200">My Gallery</h2>
+
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+
+                    <!-- Age 13 Photos -->
+                    <div class="space-y-8">
+                        <div class="card">
+                            <img src="IMG-20250915-WA0004.jpg" alt="Mohammad Farhan Reza at 13" class="w-full h-auto object-cover" onerror="this.onerror=null;this.src='https://placehold.co/600x400/1f2937/f3f4f6?text=Image+Not+Found';">
+                            <div class="p-4 bg-gray-800">
+                                <p class="text-center font-semibold text-lg text-sky-400">Age 13</p>
+                            </div>
+                        </div>
+                        <div class="card">
+                            <img src="IMG-20250915-WA0006.jpg" alt="Mohammad Farhan Reza at 13" class="w-full h-auto object-cover" onerror="this.onerror=null;this.src='https://placehold.co/600x400/1f2937/f3f4f6?text=Image+Not+Found';">
+                             <div class="p-4 bg-gray-800">
+                                <p class="text-center font-semibold text-lg text-sky-400">Age 13</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Age 6 Photos -->
+                    <div class="space-y-8">
+                        <div class="card">
+                            <img src="Screenshot_2025-04-06-22-37-47-625_com.facebook.katana.jpg" alt="Mohammad Farhan Reza at 6" class="w-full h-auto object-cover" onerror="this.onerror=null;this.src='https://placehold.co/600x400/1f2937/f3f4f6?text=Image+Not+Found';">
+                             <div class="p-4 bg-gray-800">
+                                <p class="text-center font-semibold text-lg text-indigo-400">Age 6</p>
+                            </div>
+                        </div>
+                         <div class="card">
+                            <img src="Screenshot_2025-04-06-22-38-04-156_com.facebook.katana.jpg" alt="Mohammad Farhan Reza at 6" class="w-full h-auto object-cover" onerror="this.onerror=null;this.src='https://placehold.co/600x400/1f2937/f3f4f6?text=Image+Not+Found';">
+                             <div class="p-4 bg-gray-800">
+                                <p class="text-center font-semibold text-lg text-indigo-400">Age 6</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Contact Section -->
+            <section id="contact" class="mt-16 text-center">
+                <h2 class="text-3xl font-bold text-center mb-6 text-gray-200">Find Me On</h2>
+                <div class="flex justify-center items-center space-x-8">
+                    <a href="https://www.youtube.com/@johan_editzzzz" target="_blank" class="text-gray-400 hover:text-red-500 social-icon">
+                        <i class="fab fa-youtube text-4xl"></i>
+                        <p class="mt-2 text-sm">@johan_editzzzz</p>
+                    </a>
+                    <a href="https://www.instagram.com/johan_editzzzz" target="_blank" class="text-gray-400 hover:text-pink-500 social-icon">
+                        <i class="fab fa-instagram text-4xl"></i>
+                        <p class="mt-2 text-sm">@johan_editzzzz</p>
+                    </a>
+                </div>
+            </section>
+
+        </main>
+
+        <!-- Footer -->
+        <footer class="text-center text-gray-500 mt-16 pb-4">
+            <p>&copy; 2025 Mohammad Farhan Reza. All Rights Reserved.</p>
+        </footer>
+
+    </div>
+
+</body>
+</html>
+
